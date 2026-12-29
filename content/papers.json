@@ -1,0 +1,27 @@
+{
+  "lqr-controller": {
+    "title": "LQR as a Nav2 Controller Plugin for TurtleBot3 Path Tracking",
+    "year": 2026,
+    "file": "assets/papers/lqr_controller.pdf"
+  },
+  "mapf": {
+    "title": "Multi-Agent Path Finding",
+    "year": 2025,
+    "file": "assets/papers/mapf_final_report.pdf"
+  },
+  "iot_ethics": {
+    "title": "Ethical Dilemmas in the Internet of Things",
+    "year": 2024,
+    "file": "assets/papers/ethical_dilemmas_in_the_system_of_internet_of_things.pdf"
+  },
+  "subsidies": {
+    "title": "Government Subsidies for IoT Services",
+    "year": 2022,
+    "file": "assets/papers/government_subsidy_for_internet_of_things.pdf"
+  },
+  "schools": {
+    "title": "Adapting IoT to Schools",
+    "year": 2022,
+    "file": "assets/papers/adapting_internet_of_things_to_school.pdf"
+  }
+}

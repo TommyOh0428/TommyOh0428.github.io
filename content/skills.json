@@ -1,0 +1,30 @@
+{
+  "Languages": [
+    "Python",
+    "Java",
+    "C/C++",
+    "Rust",
+    "JavaScript",
+    "TypeScript",
+    "HTML/CSS"
+  ],
+  "Cloud & DevOps": [
+    "AWS",
+    "GCP",
+    "Terraform",
+    "Docker",
+    "Kubernetes",
+    "Helm",
+    "GitHub Actions",
+    "ArgoCD"
+  ],
+  "AI & ML": ["scikit-learn", "XGBoost", "Google ADK"],
+  "Frameworks & testing": [
+    "FastAPI",
+    "React",
+    "Spring Boot",
+    "Node.js",
+    "Express.js",
+    "CMake"
+  ]
+}

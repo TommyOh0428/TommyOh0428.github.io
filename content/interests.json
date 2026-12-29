@@ -1,0 +1,33 @@
+[
+  {
+    "topic": "AI & MLOps",
+    "description": "How can teams tell whether a new model or prompt improves an AI system? Exploring reproducible evaluations for predictive models and AI agents, from comparing classifiers on the same data to testing agent behavior before deployment.",
+    "links": [
+      { "label": "Multiagent Development Framework", "project": "multiagent_development_framework" },
+      { "label": "Cardio-Score", "project": "cardio_score" }
+    ]
+  },
+  {
+    "topic": "Platform Engineering",
+    "description": "Building self-service tools so developers can provision cloud environments and deploy services without repeating manual setup. Current interests include reusable Terraform modules, automated CI checks, and GitOps workflows with Argo CD on Kubernetes."
+  },
+  {
+    "topic": "Robotics",
+    "description": "Turning webcam gestures into robotic arm movements and planned routes into smooth steering commands. A central question is how closely robots can follow their paths while avoiding collisions in shared spaces.",
+    "links": [
+      { "label": "Aether", "project": "aether" },
+      { "label": "LQR Controller", "project": "lqr_controller" },
+      { "label": "LQR Report", "paper": "lqr-controller" },
+      { "label": "Multi-Agent Path Finding", "paper": "mapf" }
+    ]
+  },
+  {
+    "topic": "Internet of Things (IoT)",
+    "description": "Exploring who controls the data collected by connected devices, whether public subsidies could make smart home technology more affordable, and how schools can use IoT while protecting student privacy.",
+    "links": [
+      { "label": "IoT Ethics", "paper": "iot_ethics" },
+      { "label": "Government Subsidies for IoT", "paper": "subsidies" },
+      { "label": "IoT in Schools", "paper": "schools" }
+    ]
+  }
+]

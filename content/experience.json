@@ -1,0 +1,57 @@
+[
+  {
+    "company": "SFU Association of Korean Canadian Scientists and Engineers",
+    "position": "Vice President",
+    "start": "2025-10",
+    "end": null,
+    "responsibilities": [
+      "Oversee chapter operations and coordinate executive members to deliver academic, professional, and engineering initiatives.",
+      "Facilitate partnerships with industry professionals, alumni, and student organizations to expand networking and mentorship opportunities.",
+      "Identify operational bottlenecks and establish standardized workflows for internal communication and event planning."
+    ]
+  },
+  {
+    "company": "Samsung Electronics",
+    "position": "Cloud DevOps Engineer Co-op",
+    "start": "2026-05",
+    "end": "2026-12",
+    "responsibilities": [
+      "Cut hands-on Apache Airflow deployment time by 75% with a CI/CD pipeline that automated DAG validation and deployment.",
+      "Standardized Google Cloud provisioning with version-controlled Terraform configurations.",
+      "Deployed a Kubernetes bastion platform with Helm, configured CPU and memory requests and limits, and integrated single sign-on (SSO).",
+      "Implemented a GitOps workflow with Argo CD to keep bastion deployments in sync with Helm charts in Git."
+    ]
+  },
+  {
+    "company": "SFU Association of Korean Canadian Scientists and Engineers",
+    "position": "Project Lead",
+    "start": "2025-10",
+    "end": "2026-04",
+    "responsibilities": [
+      "Designed a ROS 2 architecture for robotic arm simulation and camera control.",
+      "Coordinated hardware and software integration across engineering and computing teams.",
+      "Reviewed code and clarified development environment setup instructions for contributors."
+    ]
+  },
+  {
+    "company": "SFU Open Source Development Club",
+    "position": "President",
+    "start": "2024-04",
+    "end": "2026-04",
+    "responsibilities": [
+      "Led 3+ student open-source projects from proposal to deployment.",
+      "Managed project hosting on GitHub Pages and AWS and administered AWS IAM permissions for contributors.",
+      "Reviewed project proposals and mentored contributors on software architecture, code reviews, and deployment."
+    ]
+  },
+  {
+    "company": "SFU Open Source Development Club",
+    "position": "Design Lead",
+    "start": "2024-01",
+    "end": "2024-04",
+    "responsibilities": [
+      "Prototyped the club website in Figma and led front-end development.",
+      "Designed promotional posters for club events."
+    ]
+  }
+]

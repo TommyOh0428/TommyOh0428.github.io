@@ -1,0 +1,16 @@
+{
+  "name": "Tommy Oh",
+  "fullName": "Tommy (Kanggeon) Oh",
+  "headline": "Software Engineer",
+  "description": "Tommy Oh's software engineering portfolio. Cloud infrastructure, systems programming and multi-agent pathfinding in Vancouver, BC.",
+  "username": "tommy.oh",
+  "host": "devbox",
+  "photo": "assets/img/profile.jpeg",
+  "location": "Vancouver, BC",
+  "country": "Canada",
+  "program": "Software Systems",
+  "school": "Simon Fraser University",
+  "resume": "assets/resume/Tommy_s_resume.pdf",
+  "github": "https://github.com/TommyOh0428",
+  "linkedin": "https://www.linkedin.com/in/tommykanggeon-oh/"
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 80" shape-rendering="crispEdges">
+  <!-- Stars and a desktop shadow -->
+  <path fill="#62ddb0" d="M10 19h2v3h3v2h-3v3h-2v-3H7v-2h3zM78 7h2v3h3v2h-3v3h-2v-3h-3v-2h3zM89 26h2v2h-2zM20 10h2v2h-2zM5 48h2v2H5z"/>
+  <path fill="#71859a" opacity=".24" d="M5 70h10v-3h74v2h8v3H80v2H19v-2H5z"/>
+  <!-- CRT housing -->
+  <path fill="#09141b" d="M24 12h43v2h4v3h3v35h-3v3h-6v4h6v8H19v-9h6v-4h-5v-3h-2V16h2v-2h4z"/>
+  <path fill="#8598a5" d="M28 15h39v2h3v3h2v30h-3v2H28zM27 53h36v6H27zM21 60h48v5H21z"/>
+  <path fill="#c7d5d9" d="M23 15h37v2h2v33h-2v2H22v-2h-2V18h3zM22 60h35v5H22z"/>
+  <path fill="#f0f7f5" d="M23 15h36v2H23v2h-2v-2h2zM21 19h2v28h-2z"/>
+  <path fill="#435761" d="M65 21h2v15h-2zM69 22h1v14h-1zM26 20h30v2h2v19h-2v2H26v-2h-2V22h2zM42 47h15v2H42zM28 54h33v2H28z"/>
+  <path fill="#102a2b" d="M27 22h28v2h1v15h-2v2H28v-2h-2V24h1z"/>
+  <path fill="#6cf5b4" d="M33 28h3v6h-3zM46 28h3v6h-3zM37 35h2v2h4v-2h2v2h-2v2h-4v-2h-2zM26 46h4v3h-4z"/>
+  <!-- Keyboard -->
+  <path fill="#101e26" d="M19 61h37v2h3v3h3v6H11v-6h3v-2h5z"/>
+  <path fill="#a3b3bf" d="M19 63h36v2h2v2h3v3H13v-2h3v-2h3z"/>
+  <path stroke="#435761" stroke-dasharray="3 1" d="M21 64h32M18 66h38M16 68h9m2 0h17m2 0h11"/>
+  <!-- Potted succulent -->
+  <path fill="#267b61" d="M81 56v-5h-5v-5h-3v-8h5v3h4v-9h5v3h2v10h4v-3h5v7h-4v3h-6v5z"/>
+  <path fill="#66d69b" d="M83 47V34h3v9h-1v4zM75 40h3v4h3v4h-3v-3h-3zM88 50v-3h5v-3h3v3h-3v3z"/>
+  <path fill="#14212c" d="M75 54h20v6h-2v8H78v-8h-3z"/>
+  <path fill="#8b9fac" d="M77 56h16v3H77zM80 60h11v6H80z"/>
+  <path fill="#d0dde1" d="M77 56h11v2H77zM80 60h7v6h-7z"/>
+</svg>
