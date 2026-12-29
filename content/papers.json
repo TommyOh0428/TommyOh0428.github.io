@@ -5,9 +5,9 @@
     "file": "assets/papers/lqr_controller.pdf"
   },
   "mapf": {
-    "title": "Multi-Agent Path Finding",
+    "title": "Multi-Agent Path Finding [Rewritten in IEEE format]",
     "year": 2025,
-    "file": "assets/papers/mapf_final_report.pdf"
+    "file": "assets/papers/Multiagent_Path_Finding__Increasing_Cost_Tree_Search_and_Conflict_Based_Search.pdf"
   },
   "iot_ethics": {
     "title": "Ethical Dilemmas in the Internet of Things",
@@ -15,13 +15,13 @@
     "file": "assets/papers/ethical_dilemmas_in_the_system_of_internet_of_things.pdf"
   },
   "subsidies": {
-    "title": "Government Subsidies for IoT Services",
+    "title": "Government Subsidies for IoT Services [Rewritten in IEEE format]",
     "year": 2022,
-    "file": "assets/papers/government_subsidy_for_internet_of_things.pdf"
+    "file": "assets/papers/Government_Subsidy_for_Internet_of_Things__IoT__Service.pdf"
   },
   "schools": {
-    "title": "Adapting IoT to Schools",
+    "title": "Adapting IoT to Schools [Rewritten in IEEE format]",
     "year": 2022,
-    "file": "assets/papers/adapting_internet_of_things_to_school.pdf"
+    "file": "assets/papers/Using_the_Internet_of_Things_in_Classroomsand_School_Operations.pdf"
   }
 }
